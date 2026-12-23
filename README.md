@@ -22,7 +22,7 @@ Zero-dependency Python 3.10+ toolkit for Printify print-on-demand work: catalog,
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/printify-connector.git
+git clone https://github.com/NullAITech/printify-connector.git
 cd printify-connector
 python3 -m pip install -e .
 
@@ -39,7 +39,7 @@ printify-connector margins --blueprint bella_canvas_3001 --price 29.99 --shippin
 printify-connector audit --blueprint bella_canvas_3001 --width 4500 --height 5400
 ```
 
-`npm start` runs the same `python3 server.py --host 127.0.0.1 --port 8115`. Zoth Studio v2 dossier: https://zoth.nullai.tech/tools/printify-connector. Runtime dependencies: none (Python standard library only).
+`npm start` runs the same `python3 server.py --host 127.0.0.1 --port 8115`. Zoth Studio v2 dossier: https://zoth.tech/tools/printify-connector. Runtime dependencies: none (Python standard library only).
 
 ```mermaid
 flowchart LR
